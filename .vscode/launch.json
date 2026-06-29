@@ -8,7 +8,7 @@
             "type": "chrome",
             "request": "launch",
             "name": "Open doc.html",
-            "file": "c:\\Users\\diego\\OneDrive\\Desktop\\ProyectoPersonal\\cronometro.html"
+            "file": "c:\\Users\\diego\\OneDrive\\Desktop\\ProyectoPersonal\\adivina.html"
         }
     ]
 }
