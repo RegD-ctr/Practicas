@@ -16,8 +16,8 @@ btnBuscar.addEventListener("click", async function(){
     console.log(ciudad)
 
     if (ciudad === "") {
-        resultado.textContent = "Ingresa una ciudad";
-        return;
+        resultado.textContent = "Ingresa una ciudad"
+        return
     }
 
     let url = `https://api.openweathermap.org/data/2.5/weather?q=${ciudad}&appid=${API_KEY}&units=metric&lang=es`
